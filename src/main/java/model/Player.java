@@ -15,9 +15,8 @@ public class Player {
     private Scanner sc;
 
     public Move makeMove(Board board){
-        System.out.println("Please enter row no ");
+        System.out.println("Please enter your move (row, col): ");
         int row = sc.nextInt();
-        System.out.println("Please enter col no");
         int col = sc.nextInt();
         return new Move(new Cell(row, col));
     }
